@@ -30,7 +30,7 @@ Traditional freelance platforms often rely on centralized trust and manual dispu
 
 1. The client creates an escrow and sets the freelancer and payment amount.
 2. The client funds the escrow with the exact ETH amount.
-3. The freelancer starts work and submits the deliverable.
+3. The freelancer starts work and submits the deliverable.   
 4. The client approves the work and the payment is released automatically.
 5. If work is disputed, an arbitrator resolves the case fairly.
 
