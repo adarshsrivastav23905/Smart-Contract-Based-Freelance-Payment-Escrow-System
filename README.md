@@ -16,7 +16,7 @@ This project locks funds in a smart contract until the client approves the work,
 
 </div>
 
----
+---    
 
 ## Overview
 
